@@ -1,4 +1,4 @@
----
+it's have a very smooth at the beginning and it's start lagging 
 manufacturer: samsung
 
 ---
